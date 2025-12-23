@@ -1,0 +1,254 @@
+body {
+    height: 95vh;
+    width: 95vw;
+    background-color: black;
+    margin: 0rem;
+}
+img { 
+    border-radius: 50%;
+    padding: 5px;
+    width:30svh;
+    height: 30svb; 
+}
+#profile { 
+    color: rgb(255, 255, 255);
+    display: grid;
+    align-content: center;
+    place-items: center;
+}
+.hidden { 
+    opacity: 0; 
+    transition: all 3000ms;
+}
+.show { 
+    opacity: 1; 
+}
+.text { 
+    font-size: 4svh;
+    border-radius: clamp(0.4rem, 0.75vw, 1rem);
+    text-align: left;
+}
+
+p { 
+    font-size: 3svh; 
+    text-align: center;
+}
+#title { 
+   font-size: 8svh;
+   text-align: left;
+}
+
+#usernametitle { 
+    font-family: 'Space Mono', monospace;
+    font-size: clamp(3rem, 10vw, 10rem);
+    color: white;
+    padding: 0rem clamp(1rem, 2vw, 3rem);
+    border-radius: clamp(0.4rem, 0.75vw, 1rem);
+}
+h5 {
+    font-family: 'Space Mono', monospace;
+    font-size: clamp(3rem, 10vw, 10rem);
+    color: white;
+    padding: 0rem clamp(1rem, 2vw, 3rem);
+    border-radius: clamp(0.4rem, 0.75vw, 1rem);
+} 
+
+ 
+h4 {
+    font-family: 'Space Mono', monospace;
+    font-size: clamp(3rem, 10vw, 10rem);
+    color: white;
+    padding: 0rem clamp(1rem, 2vw, 3rem);
+    border-radius: clamp(0.4rem, 0.75vw, 1rem);
+}
+
+ 
+h3 {
+    font-family: 'Space Mono', monospace;
+    font-size: clamp(3rem, 10vw, 10rem);
+    color: white;
+    padding: 0rem clamp(1rem, 2vw, 3rem);
+    border-radius: clamp(0.4rem, 0.75vw, 1rem);
+}
+
+
+#usernametitle:hover , .text3:hover  , .control2:hover , .text2:hover , .text:hover , #title:hover , #button:hover , .control:hover { 
+    background-color: white;
+    color: black;
+} 
+
+
+#form { 
+    margin-top: 10svh;
+    color: rgb(255, 255, 255);
+    display: grid;
+    align-content: left;
+    place-items: left;
+}
+#paper_form {
+	color:#FFF;
+	font-size:20px;
+    margin-bottom: 5svh;
+    display: grid;
+    align-content: center;
+    place-items: center;
+}
+#margin {
+	margin-left:12px;
+	margin-bottom:20px;
+	-webkit-user-select: none;
+	-moz-user-select: none;
+	-ms-user-select: none;
+	-o-user-select: none;
+	user-select: none; 
+}
+textarea {
+	width:500px;
+	overflow:hidden;
+	background-color:#FFF;
+	color:#222;
+	font-family:Courier, monospace;
+	font-weight:normal;
+	font-size:24px;
+	resize:none;
+	line-height:40px;
+	padding-left:100px;
+	padding-right:100px;
+	padding-top:45px;
+	padding-bottom:34px;
+	background-image:url(https://static.tumblr.com/maopbtg/E9Bmgtoht/lines.png), url(https://static.tumblr.com/maopbtg/nBUmgtogx/paper.png);
+	background-repeat:repeat-y, repeat;
+	-webkit-border-radius:12px;
+	border-radius:12px;
+	-webkit-box-shadow: 0px 2px 14px #000;
+	box-shadow: 0px 2px 14px #000;
+	border-top:1px solid #FFF;
+	border-bottom:1px solid #FFF;
+}
+.control2 {
+    height: 7svh;
+    margin:  20px;
+    margin-right: 7svh;
+    margin-left: 5svh;
+	width: 20svb;;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:20px;
+	color:#ffffff;
+    border: #ffffff;
+    border-top:3px solid #FFF;
+	border-bottom:3px solid #FFF;
+    border-left: 3px solid #FFF;
+    border-right: 3px solid #FFF;
+    border-radius: 20%;
+	background-color: #000000; 
+    outline: 1px solid transparent;
+    box-shadow: 0 0 1px rgba(255, 255, 255, 0);
+    border-radius: 56px;
+    
+}
+.control  {
+    height: 5svh;
+    margin:  20px;
+    margin-right: 20svh;
+	width: 20svb;;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:20px;
+	color:#ffffff;
+    border: #ffffff;
+    border-top:3px solid #FFF;
+	border-bottom:3px solid #FFF;
+    border-left: 3px solid #FFF;
+    border-right: 3px solid #FFF;
+    border-radius: 20%;
+	background-color: #000000; 
+    outline: 1px solid transparent;
+    box-shadow: 0 0 1px rgba(255, 255, 255, 0);
+    border-radius: 56px;
+    
+}
+.control2 { 
+    margin-bottom: 6svh;
+    margin-top: 0;
+}
+#Your_UserName.control2 { 
+    margin-top: 0;
+}
+#Create_account.control { 
+    margin-bottom: 7svh;
+}
+#Enter_UserName.control { 
+    margin-top: 0;
+}
+
+#log_in_form{
+    display: grid;
+    left: -0.5%;
+    top: -3%;
+    align-content: left;
+    place-items: left;
+    position: absolute;
+    border: #ffffff;
+	border-bottom:0.5svh solid #FFF;
+    border-right: 0.5svh solid #FFF;
+    border-radius: 10%;
+	background-color: #000000; 
+    outline: 1px solid transparent;
+
+}
+
+#creat_account_form { 
+    display: grid;
+    top: -5%;
+    left: 87%;
+    align-content: right;
+    place-items: right;
+    position: absolute;
+    border: #ffffff;
+	border-bottom:0.5svh solid #FFF;
+    border-left: 0.5svh solid #FFF;
+    border-radius: 10%;
+	background-color: #000000; 
+    outline: 1px solid transparent;
+}
+
+#button {
+	cursor:pointer;
+	margin-top:20px;
+	height:40px;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:20px;
+	color:#ffffff;
+    border-radius: 10%;
+    border: #ffffff;
+    border-top:1px solid #FFF;
+	border-bottom:1px solid #FFF;
+    border-left: 2px solid #FFF;
+    border-right: 2px solid #FFF;
+    outline: 1px solid transparent;
+    border-radius: 56px;
+	background-color: #000000; 
+	background-repeat:repeat-x;
+}
+#button:active {
+	zoom: 1;
+	filter: alpha(opacity=80);
+	opacity: 0.8;
+}
+#button:focus {
+	zoom: 1;
+	filter: alpha(opacity=80);
+	opacity: 0.8;
+}
+#x_image { 
+    width: 100px;
+    height: 100px; 
+    margin-bottom: 10svh;
+}
+#wrapper {
+	width:700px;
+	height:auto;
+	margin-left:auto;
+	margin-right:auto;
+	margin-top:24px;
+	margin-bottom:100px;
+} 

@@ -1,0 +1,76 @@
+<!DOCTYPE html> 
+
+<html> 
+    <link rel="stylesheet" href="style.css"> 
+    <script defer src="app.js"></script>
+    <body> 
+        <div class="hidden" id="log_in_form"> 
+            <form class="hidden" id="form" method="get" action="">  
+                <input id="Your_UserName" class="control2" type="text" placeholder="Your UserName" >
+                <input onclick="Log_in()" id="Log" class="control2" type="button" value="Log in">     
+            </form> 
+        </div> 
+        <div class="hidden" id="creat_account_form"> 
+            <form class="hidden" id="form" method="get" action="">  
+                <input id="Enter_UserName" class="control" type="text" placeholder="Enter UserName" required >
+                <input id="Enter_Job" class="control" type="text" placeholder="Enter Job" required>
+                <input id="Enter_Location" class="control" type="text" placeholder="Enter Location" required>
+                <input id="Enter_gmail" class="control" type="text" placeholder="Enter gmail" required>
+                <input id="Enter_File_Image" class="control" type="text" placeholder="Enter image adress" required>
+                <input id="create_account" onclick="Create_account()" class="control" type="button" value="Create account">    
+            </form> 
+        </div>
+     <div id="profile">
+
+        <form> 
+        <table class="hidden" >
+           <tr class="hidden"> 
+            <td  class="hidden" rowspan="4">  
+            <img  id="myimage" src="https://static.vecteezy.com/system/resources/previews/008/442/086/non_2x/illustration-of-human-icon-user-symbol-icon-modern-design-on-blank-background-free-vector.jpg" alt="error">
+            </td  class="hidden">
+            <th data-value="Guest"class="hidden" id="usernametitle">Guest</th>
+            </tr>
+            <tr  class="hidden"> <td id="prf" class="text" >my job</td></tr>
+           <tr  class="hidden"> <td id="location" class="text" >Location</td></tr> 
+           <tr  class="hidden"> <td id="email" class="text" >my_user@gmail.com</td></tr>   
+        </table>
+        </form>
+        
+        <h5  data-value="About" class="hidden" id="title">About</h5> 
+        <p class="hidden" id="About" >Write about yourself ! ^_^ </p>
+        <div id="wrapper">
+
+            <form id="paper_form" method="get" action="">
+                <textarea class="hidden" placeholder="Enter something about you." id="write_about" name="text3" rows="4" style="overflow: hidden; word-wrap: break-word; resize: none; height: 160px; "></textarea>  
+                <br>
+                <input onclick="edit_about()" class="hidden" id="button" type="button" value="save about ">
+                
+            </form>
+        </div>
+        <h4  data-value="Experience" class="hidden" id="title">Experience</h4>
+        <p class="hidden" id="Experience"  >Write about Experience ! ^_^</p>
+        <div id="wrapper">
+            <form id="paper_form" method="get" action="">
+                <textarea  class="hidden" placeholder="Enter your job." id="write_exp" name="text3" rows="4" style="overflow: hidden; word-wrap: break-word; resize: none; height: 160px; "></textarea>  
+                <br>
+                <input class="hidden" onclick="edit_exp()" id="button" type="button" value="save experience">          
+            </form>
+        </div> 
+        <h3 data-value="Contact" class="hidden" id="title">Contact</h3> 
+        <p class="hidden" id="text2">Twitter</p>
+        <a href="https://twitter.com/CatsIX">
+        <img id="x_image"src="https://freepnglogo.com/images/all_img/1691832460x-twitter-logo-png.png">
+        </a>
+        <p class="hidden" id="text2">Yotube</p> 
+        <a href="https://youtu.be/xvFZjo5PgG0?si=q7BBmaoMETOnzipZ">
+        <img id="x_image"src="https://static.vecteezy.com/system/resources/thumbnails/023/986/704/small/youtube-logo-youtube-logo-transparent-youtube-icon-transparent-free-free-png.png">
+        </a>
+        <p class="hidden" id="text2">Facebook</p> 
+        <a href="https://www.facebook.com">
+        <img id="x_image"src="https://upload.wikimedia.org/wikipedia/commons/6/6c/Facebook_Logo_2023.png">
+        </a>
+    
+
+    </div>
+    </body>
+</html>
